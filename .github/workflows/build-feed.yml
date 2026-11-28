@@ -164,7 +164,7 @@ jobs:
           # Ensure feed metadata/signatures are generated in SDK output.
           echo "CONFIG_SIGNED_PACKAGES=y" >> .config
 
-          make defconfig
+          make defconfig FORCE=1
 
       - name: Build AmneziaWG packages
         run: |

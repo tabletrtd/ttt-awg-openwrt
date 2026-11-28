@@ -1,5 +1,8 @@
 name: Create Release on Tag
 
+env:
+  FORCE: 1
+
 on:
   push:
     tags:
